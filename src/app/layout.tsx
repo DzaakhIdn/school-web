@@ -10,6 +10,11 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "HSI Boarding School",
   description: "Offical Website of HSI Boarding School",
+  verification: {
+    other: {
+      "facebook-domain-verification": "1jaza5ycvfrq8m3nblqf460gez4a4j",
+    },
+  },
 };
 
 export default function RootLayout({
